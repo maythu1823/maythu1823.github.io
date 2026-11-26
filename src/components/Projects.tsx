@@ -35,7 +35,7 @@ const projects = [
       'Designed and implemented frontend interfaces',
       'Prepared project documentation',
     ],
-    technologies: [],
+    technologies: ['Python'],
     featured: false,
   },
   {
@@ -49,7 +49,7 @@ const projects = [
       'Prepared and organized project documentation',
       'Performed software testing to check system functionality',
     ],
-    technologies: [],
+    technologies: ['Next.js','OLLAMA','SQLite'],
     featured: false,
   },
   {
@@ -66,6 +66,30 @@ const projects = [
     technologies: ['Java','MySQL'],
     featured: false,
   },
+
+{
+  number: '05',
+  category: 'WEB APPLICATION',
+  projectType: 'Internship Project',
+  contribution: 'Full-Stack Project Experience',
+  title: 'Event Management System',
+  description:
+    'A web-based application designed to help organizations plan, organize, manage, and monitor events, participants, and attendance.',
+  responsibilities: [
+    'Worked with React for component-based frontend development',
+    'Worked with Laravel RESTful APIs and Sanctum authentication',
+    'Used MySQL to manage users, events, participants, and attendance records',
+    'Worked with QR code generation and email queue functionality',
+  ],
+  technologies: [
+    'React',
+    'Laravel',
+    'MySQL',
+    'Axios',
+    'Laravel Sanctum',
+  ],
+  featured: false,
+},
 ];
 
 const Projects = () => {

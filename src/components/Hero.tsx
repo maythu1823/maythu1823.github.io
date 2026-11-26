@@ -5,10 +5,10 @@ const Hero = () => {
   return (
     <section className="hero" id="home">
       <div className="hero-content">
-        <div className="hero-status">
+        {/* <div className="hero-status">
           <span className="status-dot"></span>
           Junior Software Engineer
-        </div>
+        </div> */}
 
         <p className="hero-greeting">Hello, I'm</p>
 
@@ -53,7 +53,7 @@ const Hero = () => {
         </div>
       </div>
 
-      <div className="hero-visual">
+      {/* <div className="hero-visual">
         <div className="hero-card">
           <div className="card-top">
             <span>MY PROFILE</span>
@@ -89,14 +89,8 @@ const Hero = () => {
           </div>
         </div>
 
-        <div className="floating-tag tag-one">
-          <span>⚡</span> React Developer
-        </div>
-
-        <div className="floating-tag tag-two">
-          <span>⌘</span> Problem Solver
-        </div>
-      </div>
+        
+      </div> */}
 
       <div className="hero-bottom">
         <span>SCROLL TO EXPLORE</span>

@@ -24,9 +24,9 @@ const Navbar = () => {
         ))}
       </div>
 
-      <a href="#contact" className="navbar-contact">
+      {/* <a href="#contact" className="navbar-contact">
         Let's Talk <span>↗</span>
-      </a>
+      </a> */}
     </nav>
   );
 };
