@@ -1,0 +1,158 @@
+
+.skills {
+  padding: 110px 9%;
+  background: #101014;
+  border-top: 1px solid #24242a;
+}
+
+.skills-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.skills .section-heading {
+  max-width: 650px;
+  margin-bottom: 55px;
+}
+
+.skills .section-heading h2 {
+  margin-bottom: 18px;
+}
+
+.skills-subtitle {
+  color: #92929d;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skill-category {
+  padding: 30px;
+  background: #19191f;
+  border: 1px solid #303039;
+  border-radius: 12px;
+  transition: 0.25s;
+}
+
+.skill-category:hover {
+  border-color: #b7f36b;
+  transform: translateY(-4px);
+}
+
+.skill-category-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.skill-number {
+  color: #b7f36b;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+}
+
+.skill-category-header h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  color: #e9e9ed;
+}
+
+.skill-description {
+  margin: 15px 0 25px;
+  color: #92929d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 14px;
+  background: #24242c;
+  border: 1px solid #393942;
+  border-radius: 7px;
+  transition: 0.2s;
+}
+
+.skill-item:hover {
+  background: #292e22;
+  border-color: #b7f36b;
+}
+
+.skill-icon {
+  font-size: 17px;
+}
+
+.skill-name {
+  color: #d6d6dc;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.skills-note {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 35px;
+  padding: 22px 25px;
+  border: 1px solid #34343b;
+  border-radius: 9px;
+}
+
+.skills-note-icon {
+  color: #b7f36b;
+  font-size: 22px;
+}
+
+.skills-note p {
+  color: #9999a4;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .skills {
+    padding: 85px 5%;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .skills {
+    padding: 75px 6%;
+  }
+
+  .skill-category {
+    padding: 22px 18px;
+  }
+
+  .skill-category-header h3 {
+    font-size: 17px;
+  }
+
+  .skill-item {
+    padding: 9px 11px;
+  }
+
+  .skills-note {
+    align-items: flex-start;
+    padding: 18px;
+  }
+}
